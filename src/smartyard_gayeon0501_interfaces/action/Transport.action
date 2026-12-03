@@ -1,0 +1,8 @@
+string destination
+int32 load_count
+---
+bool success
+string message
+---
+string current_status
+float32 progress
